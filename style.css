@@ -115,9 +115,10 @@ body {
 
 .hero-visual .hero-image-layer {
     position: absolute;
-    background-image: var(--hero-image, url('../images/osaka_hero.jpg'));
+    background-image: var(--hero-image, url('./images/usj2.jpg'));
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
     width: 100%;
     height: 100%;
 }
