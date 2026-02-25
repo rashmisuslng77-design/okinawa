@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osaka Tourist Spots</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="top-nav">
+        <div class="nav-logo">
+            Osaka
+        </div>
+        <div class="nav-actions">
+            <a href="" class="nav-cta">
+                INQUIRY
+            </a>
+            <buttom class="menu-btn">
+                <span></span>
+                <span></span>
+            </buttom>
+        </div>
+    </header>
+    <nav class="mobile-menu">
+        <button class="mobile-menu-close">
+            &times;
+        </button>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#spots">Spots</a></li>
+            <li><a href="#info">Seasons</a></li>
+            <li><a href="#recommend">Recommend</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="home" class="hero hero-visual">
+            <div class="hero-frame">
+                <div class="hero-image-layer"></div>
+                <div class="hero-content">
+                    <h2 class="hero-kicker">
+                        DISCOVER
+                    </h2>
+                    <p class="hero-title">
+                        Osaka
+                    </p>
+                    <span class="hero-sub">
+                        in japan
+                    </span>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>
+                    SCROLL
+                </span>
+                <span class="scroll-line"></span>
+            </div>
+            </div>
+        </section>
+        <section id="recommend" class="spots-section">
+            <div class="container">
+                <h2 class="section-title">
+                    Osaka Recommend Spots
+                </h2>
+                <div class="spots-grid scroll-reveal">
+                    <article class="spot-card">
+                        <div class="spot-image">
+                            <img src="./images/osaka_castle.jpg" alt="Osaka Castle">
+                        </div>
+                        <div class="spot-content">
+                            <h3>
+                                Osaka Castle
+                                <span>大阪城</span>
+                            </h3>
+                            <p>
+                                A famous landmark of Osaka with a history of unification.
+                            </p>
+                            <div class="spot-tags">
+                                <span class="tag">History</span>
+                                </span><span class="tag">Culture</span>
+                            </div>
+                            <buttom class="more-info-btn" onclick="showSpotInfo('osakacastle')">
+                                See Details
+                            </buttom>
+                        </div>
+                    </article>
+                    <article class="spot-card">
+                        <div class="spot-image">
+                            <img src="./images/kaiyukan_v2.jpg" alt="Kaiyukan Aquarium" class="alt">
+                        </div>
+                        <div class="spot-content">
+                            <h3>
+                                Kaiyukan Aquarium
+                                <span>海遊館</span>
+                            </h3>
+                            <p>
+                                One of the largest aquariums in the world, famous for its whale sharks.
+                            </p>
+                            <div class="spot-tags">
+                                <span class="tag">Aquarium</span>
+                                </span><span class="tag">For Families</span>
+                            </div>
+                            <buttom class="more-info-btn" onclick="showSpotInfo('kaiyukan')">
+                                See Details
+                            </buttom>
+                        </div>
+                    </article>
+                    <article class="spot-card">
+                        <div class="spot-image">
+                            <img src="./images/dotonbori_v2.jpg" alt="Dotonbori">
+                        </div>
+                        <div class="spot-content">
+                            <h3>
+                                Dotonbori
+                                <span>道頓堀</span>
+                            </h3>
+                            <p>
+                                A vibrant district famous for its neon lights, Glico Man sign, and street food.
+                            </p>
+                            <div class="spot-tags">
+                                <span class="tag">Shopping</span>
+                                </span><span class="tag">Gourmet</span>
+                            </div>
+                            <buttom class="more-info-btn" onclick="showSpotInfo('dotonbori')">
+                                See Details
+                            </buttom>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <section id="info" class="info-section">
+            <div class="container">
+                <h2>Best season for okinawa tourism</h2>
+                <div class="season-info scroll-reveal">
+                    <div class="season-card">
+                        <h3>Spring(march - May)</h3>
+                        <p>
+                            the pleasant climate is perfect for sightseeing
+                        </p>
+                    </div>
+                    <div class="season-card">
+                        <h3>summer(june - August)</h3>
+                        <p>
+                            rhe best season for marin sports.
+                        </p>
+                    </div>
+                    <div class="season-card">
+                        <h3>Autumn (September-November)</h3>
+                        <p>
+                            Cooler weather, comfortable sightseeing.
+                        </p>
+                    </div>
+                    <div class="season-card">
+                        <h3>Winter (December-February)</h3>
+                        <p>
+                            Warmer than the mainland.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Osaka All right reserved.</p>
+        </div>
+    </footer>
+    <div class="spot-info-templates">
+        <div id="spot-info-osakacastle" class="spot-info-template">
+            <h2>
+                Osaka Castle
+            </h2>
+            <p class="spot-info-lead">
+                A famous landmark of Osaka with a history of unification.
+                Known for its beautiful architecture and historical significance.
+            </p>
+            <h3 class="spot-info-heading">
+                Highlights
+            </h3>
+            <ul class="spot-info-list">
+                <li>
+                    Main Tower: Offers a panoramic view of Osaka city.
+                    The interior is a museum.
+                </li>
+            </ul>
+            <h3 class="spot-info-heading">
+                Travel Tips
+            </h3>
+            <p class="spot-info-tip">
+                The park is vast, so comfortable walking shoes are recommended.
+                Cherry blossom season is particularly beautiful.
+            </p>
+
+            <h3 class="spot-info-heading">
+                Best Season
+            </h3>
+            <p class="spot-info-season">
+                Open all year. Spring (March - April) for cherry blossoms
+                and autumn (November) for foliage are especially popular.
+            </p>
+            <img src="./images/osaka_castle.jpg" alt="Osaka Castle">
+
+        </div>
+        <!-- Kaiyukan -->
+        <div id="spot-info-kaiyukan" class="spot-info-template">
+            <h2>
+                Kaiyukan Aquarium
+            </h2>
+            <p class="spot-info-lead">
+                One of the world's largest aquariums,
+                showcasing the Pacific Rim's marine life.
+            </p>
+            <h3 class="spot-info-heading">
+                Highlights
+            </h3>
+            <ul class="spot-info-list">
+                <li>
+                    Pacific Ocean Tank: Home to the majestic whale sharks.
+                </li>
+            </ul>
+            <h3 class="spot-info-heading">
+                Travel Tips
+            </h3>
+            <p class="spot-info-tip">
+                Buy tickets in advance to avoid queues.
+                Feeding times are a must-see.
+            </p>
+
+            <h3 class="spot-info-heading">
+                Best Season
+            </h3>
+
+            <p class="spot-info-season">
+                Open all year. Great for rainy days.
+                Weekdays are generally less crowded.
+            </p>
+            <img src="./images/kaiyukan_v2.jpg" alt="Kaiyukan Aquarium">
+        </div>
+        <!-- Dotonbori -->
+        <div id="spot-info-dotonbori" class="spot-info-template">
+            <h2>
+                Dotonbori district
+            </h2>
+            <p class="spot-info-lead">
+                A lively street in Minami, Osaka,
+                famous for its neon lights and food culture.
+            </p>
+            <h3 class="spot-info-heading">
+                Highlights
+            </h3>
+            <ul class="spot-info-list">
+                <li>
+                    Glico Man Sign: The iconic photo spot.
+                </li>
+                <li>
+                    Kuidaore Taro: The famous drumming clown.
+                </li>
+            </ul>
+            <h3 class="spot-info-heading">
+                Travel Tips
+            </h3>
+            <p class="spot-info-tip">
+                The atmosphere is best at night.
+                Try Takoyaki and Okonomiyaki from street vendors.
+            </p>
+
+            <h3 class="spot-info-heading">
+                Best Season
+            </h3>
+
+            <p class="spot-info-season">
+                Lively all year round. Especially energetic during
+                evenings and weekends.
+            </p>
+            <img src="./images/dotonbori_v2.jpg" alt="Dotonbori">
+        </div>
+    </div>
+    <div id="spotModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
